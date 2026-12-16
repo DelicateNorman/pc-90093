@@ -1,0 +1,2 @@
+p 288 shift 2 stab rank 862
+stride 1 roots 57755 nodes 153783393 cuts 2372157864 omissions 67572048
